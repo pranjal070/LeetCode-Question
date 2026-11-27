@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/pranjal070/LeetCode-Question/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/pranjal070/LeetCode-Question/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/pranjal070/LeetCode-Question/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pranjal070/LeetCode-Question/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pranjal070/LeetCode-Question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0200-number-of-islands](https://github.com/pranjal070/LeetCode-Question/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/pranjal070/LeetCode-Question/tree/master/0209-minimum-size-subarray-sum) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/pranjal070/LeetCode-Question/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/pranjal070/LeetCode-Question/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/pranjal070/LeetCode-Question/tree/master/0066-plus-one) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pranjal070/LeetCode-Question/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0223-rectangle-area](https://github.com/pranjal070/LeetCode-Question/tree/master/0223-rectangle-area) |
 | [0227-basic-calculator-ii](https://github.com/pranjal070/LeetCode-Question/tree/master/0227-basic-calculator-ii) |
 | [0367-valid-perfect-square](https://github.com/pranjal070/LeetCode-Question/tree/master/0367-valid-perfect-square) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/pranjal070/LeetCode-Question/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pranjal070/LeetCode-Question/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/pranjal070/LeetCode-Question/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/pranjal070/LeetCode-Question/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/pranjal070/LeetCode-Question/tree/master/0234-palindrome-linked-list) |
