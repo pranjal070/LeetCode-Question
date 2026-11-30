@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/pranjal070/LeetCode-Question/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/pranjal070/LeetCode-Question/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/pranjal070/LeetCode-Question/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/pranjal070/LeetCode-Question/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/pranjal070/LeetCode-Question/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/pranjal070/LeetCode-Question/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/pranjal070/LeetCode-Question/tree/master/0509-fibonacci-number) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/pranjal070/LeetCode-Question/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/pranjal070/LeetCode-Question/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/pranjal070/LeetCode-Question/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/pranjal070/LeetCode-Question/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pranjal070/LeetCode-Question/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0223-rectangle-area](https://github.com/pranjal070/LeetCode-Question/tree/master/0223-rectangle-area) |
@@ -423,4 +425,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/pranjal070/LeetCode-Question/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/pranjal070/LeetCode-Question/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
