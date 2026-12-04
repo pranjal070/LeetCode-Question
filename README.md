@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/pranjal070/LeetCode-Question/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/pranjal070/LeetCode-Question/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/pranjal070/LeetCode-Question/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/pranjal070/LeetCode-Question/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/pranjal070/LeetCode-Question/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pranjal070/LeetCode-Question/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/pranjal070/LeetCode-Question/tree/master/0198-house-robber) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/pranjal070/LeetCode-Question/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/pranjal070/LeetCode-Question/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/pranjal070/LeetCode-Question/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/pranjal070/LeetCode-Question/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pranjal070/LeetCode-Question/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0223-rectangle-area](https://github.com/pranjal070/LeetCode-Question/tree/master/0223-rectangle-area) |
 | [0227-basic-calculator-ii](https://github.com/pranjal070/LeetCode-Question/tree/master/0227-basic-calculator-ii) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/pranjal070/LeetCode-Question/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/pranjal070/LeetCode-Question/tree/master/0509-fibonacci-number) |
 ## Number Theory
 |  |
