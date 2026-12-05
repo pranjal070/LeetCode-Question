@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/pranjal070/LeetCode-Question/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pranjal070/LeetCode-Question/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/pranjal070/LeetCode-Question/tree/master/0643-maximum-average-subarray-i) |
+| [0695-max-area-of-island](https://github.com/pranjal070/LeetCode-Question/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/pranjal070/LeetCode-Question/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/pranjal070/LeetCode-Question/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/pranjal070/LeetCode-Question/tree/master/0867-transpose-matrix) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/pranjal070/LeetCode-Question/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/pranjal070/LeetCode-Question/tree/master/0695-max-area-of-island) |
 | [0867-transpose-matrix](https://github.com/pranjal070/LeetCode-Question/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/pranjal070/LeetCode-Question/tree/master/0994-rotting-oranges) |
 | [1572-matrix-diagonal-sum](https://github.com/pranjal070/LeetCode-Question/tree/master/1572-matrix-diagonal-sum) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/pranjal070/LeetCode-Question/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/pranjal070/LeetCode-Question/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/pranjal070/LeetCode-Question/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/pranjal070/LeetCode-Question/tree/master/0695-max-area-of-island) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -388,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/pranjal070/LeetCode-Question/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/pranjal070/LeetCode-Question/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/pranjal070/LeetCode-Question/tree/master/0322-coin-change) |
+| [0695-max-area-of-island](https://github.com/pranjal070/LeetCode-Question/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/pranjal070/LeetCode-Question/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
@@ -417,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/pranjal070/LeetCode-Question/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/pranjal070/LeetCode-Question/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/pranjal070/LeetCode-Question/tree/master/0695-max-area-of-island) |
 ## Graph Theory
 |  |
 | ------- |
