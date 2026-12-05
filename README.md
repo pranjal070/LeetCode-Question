@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/pranjal070/LeetCode-Question/tree/master/0424-longest-repeating-character-replacement) |
 | [0709-to-lower-case](https://github.com/pranjal070/LeetCode-Question/tree/master/0709-to-lower-case) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pranjal070/LeetCode-Question/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1592-rearrange-spaces-between-words](https://github.com/pranjal070/LeetCode-Question/tree/master/1592-rearrange-spaces-between-words) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/pranjal070/LeetCode-Question/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Recursion
 |  |
