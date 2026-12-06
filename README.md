@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/pranjal070/LeetCode-Question/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/pranjal070/LeetCode-Question/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/pranjal070/LeetCode-Question/tree/master/0148-sort-list) |
+| [0242-valid-anagram](https://github.com/pranjal070/LeetCode-Question/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/pranjal070/LeetCode-Question/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pranjal070/LeetCode-Question/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/pranjal070/LeetCode-Question/tree/master/0912-sort-an-array) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/pranjal070/LeetCode-Question/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pranjal070/LeetCode-Question/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/pranjal070/LeetCode-Question/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/pranjal070/LeetCode-Question/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/pranjal070/LeetCode-Question/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/pranjal070/LeetCode-Question/tree/master/0424-longest-repeating-character-replacement) |
 | [0460-lfu-cache](https://github.com/pranjal070/LeetCode-Question/tree/master/0460-lfu-cache) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/pranjal070/LeetCode-Question/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/pranjal070/LeetCode-Question/tree/master/0022-generate-parentheses) |
 | [0227-basic-calculator-ii](https://github.com/pranjal070/LeetCode-Question/tree/master/0227-basic-calculator-ii) |
+| [0242-valid-anagram](https://github.com/pranjal070/LeetCode-Question/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/pranjal070/LeetCode-Question/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/pranjal070/LeetCode-Question/tree/master/0424-longest-repeating-character-replacement) |
 | [0709-to-lower-case](https://github.com/pranjal070/LeetCode-Question/tree/master/0709-to-lower-case) |
