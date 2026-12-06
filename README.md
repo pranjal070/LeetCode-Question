@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/pranjal070/LeetCode-Question/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pranjal070/LeetCode-Question/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/pranjal070/LeetCode-Question/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/pranjal070/LeetCode-Question/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/pranjal070/LeetCode-Question/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pranjal070/LeetCode-Question/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/pranjal070/LeetCode-Question/tree/master/0148-sort-list) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/pranjal070/LeetCode-Question/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/pranjal070/LeetCode-Question/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/pranjal070/LeetCode-Question/tree/master/0022-generate-parentheses) |
+| [0125-valid-palindrome](https://github.com/pranjal070/LeetCode-Question/tree/master/0125-valid-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/pranjal070/LeetCode-Question/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/pranjal070/LeetCode-Question/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/pranjal070/LeetCode-Question/tree/master/0344-reverse-string) |
