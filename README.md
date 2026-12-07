@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/pranjal070/LeetCode-Question/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pranjal070/LeetCode-Question/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pranjal070/LeetCode-Question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/pranjal070/LeetCode-Question/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/pranjal070/LeetCode-Question/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/pranjal070/LeetCode-Question/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/pranjal070/LeetCode-Question/tree/master/0200-number-of-islands) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/pranjal070/LeetCode-Question/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/pranjal070/LeetCode-Question/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/pranjal070/LeetCode-Question/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/pranjal070/LeetCode-Question/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pranjal070/LeetCode-Question/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/pranjal070/LeetCode-Question/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pranjal070/LeetCode-Question/tree/master/0628-maximum-product-of-three-numbers) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/pranjal070/LeetCode-Question/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/pranjal070/LeetCode-Question/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/pranjal070/LeetCode-Question/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/pranjal070/LeetCode-Question/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/pranjal070/LeetCode-Question/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/pranjal070/LeetCode-Question/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/pranjal070/LeetCode-Question/tree/master/0349-intersection-of-two-arrays) |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pranjal070/LeetCode-Question/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/pranjal070/LeetCode-Question/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0148-sort-list](https://github.com/pranjal070/LeetCode-Question/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/pranjal070/LeetCode-Question/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/pranjal070/LeetCode-Question/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -293,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/pranjal070/LeetCode-Question/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/pranjal070/LeetCode-Question/tree/master/0912-sort-an-array) |
 ## Bit Manipulation
 |  |
@@ -468,4 +473,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/pranjal070/LeetCode-Question/tree/master/0014-longest-common-prefix) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/pranjal070/LeetCode-Question/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
